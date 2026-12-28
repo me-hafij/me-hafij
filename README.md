@@ -8,9 +8,8 @@
 <p align="center"><b>Hafij</b> · Hi! I'm a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning. I'm passionate about programming, problem-solving, and exploring how technology can solve real-world problems.</p>
 <p align="center"><a href="mailto:heyhafij@gmail.com"><img src="./assets/links/email.svg" alt="heyhafij@gmail.com" height="28"></a> <a href="https://www.instagram.com/me_hafij"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.linkedin.com/in/myselfhafij07/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
-> **Mission brief.** Hi, I'm Hafij, a 2nd year college student pursuing CSE in AIML. I'm currently a beginner. Looking forward to learn and create exciting things through my journey in this tech world. Wish me luck :) 
->
-> **Current objective.** Learning Python and Web dev.
+> **Current Objective:** Learning, experimenting, building projects, and becoming a better problem solver every day.<br/>
+> **My Philosophy.** Learn by building. Improve through experimentation. Stay curious.
 
 #### Telemetry
 
